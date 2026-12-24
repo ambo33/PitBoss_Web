@@ -348,6 +348,11 @@ function MarketingFooter({ startPath }: { startPath: string }) {
         <Link to="/demo">Full Demo</Link>
         <Link to="/pricing">Pricing</Link>
         <Link to="/terms">Terms</Link>
+        <a href="/poker-timer/">Poker timer</a>
+        <a href="/poker-tournament-clock/">Tournament clock</a>
+        <a href="/poker-tournament-director/">Tournament director</a>
+        <a href="/home-poker-league/">Home poker league guide</a>
+        <a href="/home-poker-tournament/">Home poker tournament guide</a>
       </nav>
     </footer>
   );
